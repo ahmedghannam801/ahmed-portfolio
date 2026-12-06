@@ -19,5 +19,5 @@ Other scripts: `npm run build`, `npm run lint`, `npm run preview`.
 
 ## More
 
-- Founder project: [Aionvia](https://aionvia.pages.dev) (code in [careerdev4ai](https://github.com/ahmedghannam801/careerdev4ai))
+- Founder project: [Aionvia](https://aionvia.site) (code in [careerdev4ai](https://github.com/ahmedghannam801/careerdev4ai))
 - LinkedIn: <https://www.linkedin.com/in/ahmed-ebrahim2/>
