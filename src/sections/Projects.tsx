@@ -6,12 +6,58 @@ gsap.registerPlugin(ScrollTrigger);
 
 const projects = [
   {
+    name: "Medicare inpatient billing, 2013-2024",
+    category: "Data Analysis",
+    description:
+      "2.1 million hospital-DRG records and $942bn of Medicare payments: hospitals now bill 6.09x what Medicare pays, and one DRG (sepsis) is 12% of all spend. Python and SQL star schema behind a Power BI report.",
+    tech: ["Python", "SQL", "Power BI"],
+    image: "/images/cms-medicare.jpg",
+    link: "https://cms-medicare-drg.surge.sh/",
+  },
+  {
+    name: "Lending Club credit risk, 2016-2018",
+    category: "Data Analysis",
+    description:
+      "1.37 million real loans and $20.9bn funded: default is 17% of resolved loans, and the pricing curve holds to grade E then breaks, with F and G charging 28-30% and returning 5.5% and 2.7%. Python, SQL star schema and Power BI.",
+    tech: ["Python", "SQL", "Power BI"],
+    image: "/images/lending-club.jpg",
+    link: "https://lending-club-credit-risk.surge.sh/",
+  },
+  {
+    name: "Olist delivery and satisfaction",
+    category: "Data Analysis",
+    description:
+      "99,441 real orders: a late delivery costs 1.7 review points and is six times more likely to get one or two stars, and 96.9% of customers never come back for a second order. Python, SQL with two fact tables, and Power BI.",
+    tech: ["Python", "SQL", "Power BI"],
+    image: "/images/olist.jpg",
+    link: "https://olist-delivery-analytics.surge.sh/",
+  },
+  {
+    name: "RAG over the EU AI Act and NIST frameworks",
+    category: "AI Engineering",
+    description:
+      "Retrieval-augmented answering over the EU AI Act and two NIST documents: 413 chunks and three retrievers (BM25, TF-IDF, LSA 300d) compared on 30 hand-written questions, with the questions every retriever gets wrong kept in the results.",
+    tech: ["Python", "RAG", "scikit-learn"],
+    image: "/images/rag-eu-ai-act.jpg",
+    link: "https://rag-eu-ai-act.surge.sh/",
+  },
+  {
+    name: "Recycling stream sorting from a photo",
+    category: "Computer Vision",
+    description:
+      "A MobileNetV3-Small classifier fine-tuned on TrashNet (2,527 images, six material classes) and exported to ONNX so it runs in the browser with no server. 83.6% accuracy and 0.809 macro F1 on 379 held-out images against a 23.5% baseline.",
+    tech: ["PyTorch", "ONNX", "Computer Vision"],
+    image: "/images/recycling-cv.jpg",
+    link: "https://recycling-cv.surge.sh/",
+  },
+  {
     name: "Sales Performance Dashboard",
     category: "Data Visualization",
     description:
       "An interactive Power BI dashboard tracking weekly and monthly KPIs for a mock retail business, featuring executive summary, product breakdown, and customer segmentation views.",
     tech: ["Power BI", "Excel", "DAX"],
     image: "/images/img-1.jpg",
+    link: "",
   },
   {
     name: "HR Workflow Automation",
@@ -20,6 +66,7 @@ const projects = [
       "A digital recruitment tracking system built for EYE Organization using Google Sheets and Forms, reducing manual follow-up time by 40% across 3 recruitment cycles.",
     tech: ["Google Sheets", "Google Forms"],
     image: "/images/img-2.jpg",
+    link: "",
   },
   {
     name: "Business Portfolio Website",
@@ -28,6 +75,7 @@ const projects = [
       "A responsive personal portfolio showcasing projects, skills, and certifications — built with web development fundamentals and hosted on GitHub Pages.",
     tech: ["HTML", "CSS", "JavaScript"],
     image: "/images/img-3.jpg",
+    link: "",
   },
 ];
 
@@ -165,6 +213,25 @@ export default function Projects() {
                 >
                   {project.description}
                 </p>
+
+                {project.link ? (
+                  <a
+                    href={project.link}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-block mt-4 font-body font-medium"
+                    style={{
+                      background: "rgba(251,243,243,0.1)",
+                      color: "#fbf3f3",
+                      padding: "8px 16px",
+                      borderRadius: 9999,
+                      fontSize: 13,
+                      textDecoration: "none",
+                    }}
+                  >
+                    Live site {"\u2192"}
+                  </a>
+                ) : null}
 
                 <div className="flex flex-wrap gap-2 mt-4">
                   {project.tech.map((t) => (
