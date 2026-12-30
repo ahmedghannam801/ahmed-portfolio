@@ -51,6 +51,15 @@ const projects = [
     link: "https://recycling-cv.surge.sh/",
   },
   {
+    name: "One-page website service for local businesses",
+    category: "Service sample",
+    description:
+      "The service page for a one-page website package aimed at clinics, gyms, academies and restaurants in Tanta: services and prices, photos, a WhatsApp button, address on the map and opening hours. The dentist site shown on it is the sample build, in Arabic and RTL.",
+    tech: ["HTML", "CSS", "RTL"],
+    image: "/images/tanta-service.jpg",
+    link: "https://ahmed-ibrahim-tanta.surge.sh/",
+  },
+  {
     name: "Sales Performance Dashboard",
     category: "Data Visualization",
     description:
