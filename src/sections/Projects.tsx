@@ -56,7 +56,7 @@ const projects = [
     description:
       "A live bilingual Arabic/English career platform: skills centre, CV studio with an ATS check, and job and training feeds, with AI features running on Gemini and fallback providers. Built and run as an independent product on React, Supabase and Cloudflare Pages.",
     tech: ["React", "Supabase", "Cloudflare"],
-    image: "images/aionvia.jpg",
+    image: "images/aionvia.png",
     link: "https://aionvia.site",
   },
   {
@@ -65,7 +65,7 @@ const projects = [
     description:
       "The member platform for EYE Gharbia (Ministry of Youth and Sports): meeting sign-in and attendance, task submission, announcements, HR files and a unified calendar for 306 members across 4 committees, built in Arabic and RTL on React and Supabase.",
     tech: ["React", "Supabase", "RTL"],
-    image: "images/eye-hub.jpg",
+    image: "images/eye-hub.png",
     link: "https://eye-gharbia.vercel.app/",
   },
   {
