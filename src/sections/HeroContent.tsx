@@ -116,7 +116,7 @@ export default function HeroContent() {
           }}
         >
           <img
-            src="/images/user-portrait.jpg"
+            src="images/user-portrait.jpg"
             alt="Ahmed Sobhy"
             style={{
               width: "100%",
