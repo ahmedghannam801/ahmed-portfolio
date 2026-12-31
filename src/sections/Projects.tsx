@@ -11,7 +11,7 @@ const projects = [
     description:
       "2.1 million hospital-DRG records and $942bn of Medicare payments: hospitals now bill 6.09x what Medicare pays, and one DRG (sepsis) is 12% of all spend. Python and SQL star schema behind a Power BI report.",
     tech: ["Python", "SQL", "Power BI"],
-    image: "/images/cms-medicare.jpg",
+    image: "images/cms-medicare.jpg",
     link: "https://cms-medicare-drg.surge.sh/",
   },
   {
@@ -20,7 +20,7 @@ const projects = [
     description:
       "1.37 million real loans and $20.9bn funded: default is 17% of resolved loans, and the pricing curve holds to grade E then breaks, with F and G charging 28-30% and returning 5.5% and 2.7%. Python, SQL star schema and Power BI.",
     tech: ["Python", "SQL", "Power BI"],
-    image: "/images/lending-club.jpg",
+    image: "images/lending-club.jpg",
     link: "https://lending-club-credit-risk.surge.sh/",
   },
   {
@@ -29,7 +29,7 @@ const projects = [
     description:
       "99,441 real orders: a late delivery costs 1.7 review points and is six times more likely to get one or two stars, and 96.9% of customers never come back for a second order. Python, SQL with two fact tables, and Power BI.",
     tech: ["Python", "SQL", "Power BI"],
-    image: "/images/olist.jpg",
+    image: "images/olist.jpg",
     link: "https://olist-delivery-analytics.surge.sh/",
   },
   {
@@ -38,7 +38,7 @@ const projects = [
     description:
       "Retrieval-augmented answering over the EU AI Act and two NIST documents: 413 chunks and three retrievers (BM25, TF-IDF, LSA 300d) compared on 30 hand-written questions, with the questions every retriever gets wrong kept in the results.",
     tech: ["Python", "RAG", "scikit-learn"],
-    image: "/images/rag-eu-ai-act.jpg",
+    image: "images/rag-eu-ai-act.jpg",
     link: "https://rag-eu-ai-act.surge.sh/",
   },
   {
@@ -47,8 +47,26 @@ const projects = [
     description:
       "A MobileNetV3-Small classifier fine-tuned on TrashNet (2,527 images, six material classes) and exported to ONNX so it runs in the browser with no server. 83.6% accuracy and 0.809 macro F1 on 379 held-out images against a 23.5% baseline.",
     tech: ["PyTorch", "ONNX", "Computer Vision"],
-    image: "/images/recycling-cv.jpg",
+    image: "images/recycling-cv.jpg",
     link: "https://recycling-cv.surge.sh/",
+  },
+  {
+    name: "Aionvia: career planning for Arabic speakers",
+    category: "Product",
+    description:
+      "A live bilingual Arabic/English career platform: skills centre, CV studio with an ATS check, and job and training feeds, with AI features running on Gemini and fallback providers. Built and run as an independent product on React, Supabase and Cloudflare Pages.",
+    tech: ["React", "Supabase", "Cloudflare"],
+    image: "images/aionvia.jpg",
+    link: "https://aionvia.site",
+  },
+  {
+    name: "EYE Workflow Hub",
+    category: "Web Development",
+    description:
+      "The member platform for EYE Gharbia (Ministry of Youth and Sports): meeting sign-in and attendance, task submission, announcements, HR files and a unified calendar for 306 members across 4 committees, built in Arabic and RTL on React and Supabase.",
+    tech: ["React", "Supabase", "RTL"],
+    image: "images/eye-hub.jpg",
+    link: "https://eye-gharbia.vercel.app/",
   },
   {
     name: "One-page website service for local businesses",
@@ -56,7 +74,7 @@ const projects = [
     description:
       "The service page for a one-page website package aimed at clinics, gyms, academies and restaurants in Tanta: services and prices, photos, a WhatsApp button, address on the map and opening hours. The dentist site shown on it is the sample build, in Arabic and RTL.",
     tech: ["HTML", "CSS", "RTL"],
-    image: "/images/tanta-service.jpg",
+    image: "images/tanta-service.jpg",
     link: "https://ahmed-ibrahim-tanta.surge.sh/",
   },
   {
@@ -65,7 +83,7 @@ const projects = [
     description:
       "An interactive Power BI dashboard tracking weekly and monthly KPIs for a mock retail business, featuring executive summary, product breakdown, and customer segmentation views.",
     tech: ["Power BI", "Excel", "DAX"],
-    image: "/images/img-1.jpg",
+    image: "images/img-1.jpg",
     link: "",
   },
   {
@@ -74,7 +92,7 @@ const projects = [
     description:
       "A digital recruitment tracking system built for EYE Organization using Google Sheets and Forms, reducing manual follow-up time by 40% across 3 recruitment cycles.",
     tech: ["Google Sheets", "Google Forms"],
-    image: "/images/img-2.jpg",
+    image: "images/img-2.jpg",
     link: "",
   },
   {
@@ -83,7 +101,7 @@ const projects = [
     description:
       "A responsive personal portfolio showcasing projects, skills, and certifications — built with web development fundamentals and hosted on GitHub Pages.",
     tech: ["HTML", "CSS", "JavaScript"],
-    image: "/images/img-3.jpg",
+    image: "images/img-3.jpg",
     link: "",
   },
 ];
