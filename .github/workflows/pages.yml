@@ -1,0 +1,54 @@
+name: Build and deploy portfolio
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Install dependencies
+        run: npm ci
+      - name: Project cover images
+        run: |
+          mkdir -p public/images
+          if [ ! -f public/images/aionvia.jpg ]; then
+            curl -sSL "https://api.instinct.com/-/api/r/01MB6ET9F0B3FCPB4D5NBG6TQW/cloud-browser-20261231-162702.png?e=1798820823&s=619f5ba22c4af7a47fa30cf2331f4112" -o /tmp/aionvia.png || true
+            [ -f /tmp/aionvia.png ] && convert /tmp/aionvia.png -resize 1200x675^ -gravity center -extent 1200x675 -quality 88 public/images/aionvia.jpg || true
+          fi
+          if [ ! -f public/images/eye-hub.jpg ]; then
+            curl -sSL "https://api.instinct.com/-/api/r/01MB6ETJ4D6K7KAZD298H3WQ6S/cloud-browser-20261231-162711.png?e=1798820832&s=78c856b7638edfd1a61e22cef316ace4" -o /tmp/eye.png || true
+            [ -f /tmp/eye.png ] && convert /tmp/eye.png -resize 1200x675^ -gravity center -extent 1200x675 -quality 88 public/images/eye-hub.jpg || true
+          fi
+          ls -la public/images
+      - name: Build
+        run: npm run build
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
