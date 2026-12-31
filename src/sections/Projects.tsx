@@ -51,7 +51,7 @@ const projects = [
     link: "https://recycling-cv.surge.sh/",
   },
   {
-    name: "Aionvia: career planning for Arabic speakers",
+    name: "Aionvia: career planning",
     category: "Product",
     description:
       "A live bilingual Arabic/English career platform: skills centre, CV studio with an ATS check, and job and training feeds, with AI features running on Gemini and fallback providers. Built and run as an independent product on React, Supabase and Cloudflare Pages.",
