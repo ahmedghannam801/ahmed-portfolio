@@ -72,9 +72,9 @@ const projects = [
     name: "One-page website service for local businesses",
     category: "Service sample",
     description:
-      "The service page for a one-page website package aimed at clinics, gyms, academies and restaurants in Tanta: services and prices, photos, a WhatsApp button, address on the map and opening hours. The dentist site shown on it is the sample build, in Arabic and RTL.",
+      "The service page for a one-page website package for clinics, gyms and restaurants in Tanta: prices, photos, a WhatsApp button and opening hours. The dentist site shown is the sample, in Arabic and RTL.",
     tech: ["HTML", "CSS", "RTL"],
-    image: "images/tanta-service.jpg",
+    image: "images/tanta-service.png",
     link: "https://ahmed-ibrahim-tanta.surge.sh/",
   },
   {
