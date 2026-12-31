@@ -54,7 +54,7 @@ const projects = [
     name: "Aionvia: career planning",
     category: "Product",
     description:
-      "A live bilingual Arabic/English career platform: skills centre, CV studio with an ATS check, and job and training feeds, with AI features running on Gemini and fallback providers. Built and run as an independent product on React, Supabase and Cloudflare Pages.",
+      "A live bilingual Arabic/English career platform: skills centre, CV studio with an ATS check, and job and training feeds, with AI features on Gemini and fallbacks. Built on React, Supabase and Cloudflare Pages.",
     tech: ["React", "Supabase", "Cloudflare"],
     image: "images/aionvia.png",
     link: "https://aionvia.site",
