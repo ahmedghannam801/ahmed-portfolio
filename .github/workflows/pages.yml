@@ -27,9 +27,9 @@ jobs:
       - name: Project cover images
         run: |
           mkdir -p public/images
-          curl -fsSL "https://api.instinct.com/-/api/r/01MB6ET9F0B3FCPB4D5NBG6TQW/cloud-browser-20261231-162702.png?e=1798820823&s=619f5ba22c4af7a47fa30cf2331f4112" -o public/images/aionvia.png
-          curl -fsSL "https://api.instinct.com/-/api/r/01MB6ETJ4D6K7KAZD298H3WQ6S/cloud-browser-20261231-162711.png?e=1798820832&s=78c856b7638edfd1a61e22cef316ace4" -o public/images/eye-hub.png
-          curl -fsSL "https://api.instinct.com/-/api/r/01MB6KXS0XSX940XKAH62S5VS2/cloud-browser-20261231-175615.png?e=1798826180&s=4d3d7f06af276f9fedba3cbf975cc0f3" -o public/images/tanta-service.png
+          curl -fsSL "https://ahmedghannam801.github.io/ahmed-portfolio/images/aionvia.png" -o public/images/aionvia.png
+          curl -fsSL "https://ahmedghannam801.github.io/ahmed-portfolio/images/eye-hub.png" -o public/images/eye-hub.png
+          curl -fsSL "https://ahmedghannam801.github.io/ahmed-portfolio/images/tanta-service.png" -o public/images/tanta-service.png
           file public/images/aionvia.png public/images/eye-hub.png public/images/tanta-service.png
           ls -la public/images
       - name: Build
