@@ -13,6 +13,7 @@ import Skills from "./sections/Skills";
 import Experience from "./sections/Experience";
 import Internships from "./sections/Internships";
 import Projects from "./sections/Projects";
+import DashboardProjects from "./sections/DashboardProjects";
 import Certifications from "./sections/Certifications";
 import Achievements from "./sections/Achievements";
 import Contact from "./sections/Contact";
@@ -56,6 +57,7 @@ function App() {
         <Experience />
         <Internships />
         <Projects />
+        <DashboardProjects />
         <Certifications />
         <Achievements />
         <Contact />
